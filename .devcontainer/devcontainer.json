@@ -1,0 +1,27 @@
+{
+  "name": "Ecopetrol Approvals - Node/TS",
+  "image": "mcr.microsoft.com/devcontainers/typescript-node:20",
+  "features": {
+    "ghcr.io/devcontainers/features/azure-cli:1": {}
+  },
+  "postCreateCommand": "corepack enable || true && cd frontend && npm ci || true && cd ../backend && npm ci || true",
+  "forwardPorts": [5173, 4000],
+  "portsAttributes": {
+    "5173": { "label": "Vite Frontend" },
+    "4000": { "label": "Express API" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "bradlc.vscode-tailwindcss",
+        "ms-azuretools.vscode-azurestaticwebapps",
+        "ms-azuretools.vscode-azureappservice",
+        "ms-mssql.mssql"
+      ]
+    }
+  }
+}
+
+
